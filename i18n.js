@@ -172,8 +172,10 @@
       msg_stock_limited: "Stock limité : {n} disponible pour {name}.",
       msg_fill_fields:
         "Il manque votre prénom, votre téléphone ou votre adresse de livraison.",
+      msg_fill_slot:
+        "Choisissez le jour et l'heure de votre livraison, ou repassez sur « Au plus vite ».",
       msg_slot_too_soon:
-        "Choisissez un créneau au moins 30 minutes après votre commande, le temps de préparer et livrer.",
+        "Ce créneau est trop proche : nous vous proposons le suivant. Vérifiez-le, puis validez.",
       msg_no_delivery: "Pas de livraison possible {window}. Merci de choisir un autre créneau.",
       msg_confirm_age: "Merci de confirmer votre majorité pour les boissons alcoolisées.",
       msg_redirect_payment: "Redirection vers le paiement sécurisé...",
@@ -379,8 +381,10 @@
       msg_stock_limited: "Limited stock: {n} available for {name}.",
       msg_fill_fields:
         "Your first name, phone number or delivery address is missing.",
+      msg_fill_slot:
+        "Choose the day and time of your delivery, or switch back to “As soon as possible”.",
       msg_slot_too_soon:
-        "Choose a slot at least 1 hour after your order, to allow time to prepare and deliver.",
+        "That slot is too soon: here is the next one. Check it, then confirm.",
       msg_no_delivery: "No delivery available {window}. Please choose another slot.",
       msg_confirm_age: "Please confirm you are of legal age for alcoholic drinks.",
       msg_redirect_payment: "Redirecting to secure payment...",
@@ -586,8 +590,10 @@
       msg_stock_limited: "Begrenzter Bestand: {n} verfügbar für {name}.",
       msg_fill_fields:
         "Es fehlen Ihr Vorname, Ihre Telefonnummer oder Ihre Lieferadresse.",
+      msg_fill_slot:
+        "Wählen Sie Tag und Uhrzeit Ihrer Lieferung, oder zurück zu „So schnell wie möglich“.",
       msg_slot_too_soon:
-        "Wählen Sie einen Zeitpunkt mindestens 1 Stunde nach Ihrer Bestellung, für Zubereitung und Lieferung.",
+        "Dieser Zeitpunkt ist zu früh: hier der nächste. Bitte prüfen und bestätigen.",
       msg_no_delivery: "Keine Lieferung möglich {window}. Bitte wählen Sie einen anderen Zeitpunkt.",
       msg_confirm_age: "Bitte bestätigen Sie, dass Sie für alkoholische Getränke volljährig sind.",
       msg_redirect_payment: "Weiterleitung zur sicheren Zahlung...",

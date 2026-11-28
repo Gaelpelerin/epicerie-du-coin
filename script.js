@@ -660,6 +660,10 @@ const checkoutForm = document.querySelector("[data-checkout-form]");
 // Le surlignage rouge disparait des que le client corrige le champ.
 checkoutForm?.addEventListener("input", (event) => {
   event.target.classList?.remove("field-error");
+  // Le message rouge sous le bouton, lui, ne partait jamais : « il manque votre
+  // prenom, votre telephone ou votre adresse » restait affiche alors que le
+  // client venait de tout remplir. Il croyait donc etre encore bloque.
+  if (cartMessage && cartMessage.textContent) cartMessage.textContent = "";
 });
 const deliveryDateInput = checkoutForm.querySelector('input[name="date"]');
 const deliverySlotInput = checkoutForm.querySelector('input[name="slot"]');
@@ -740,26 +744,64 @@ function formatDateInput(date) {
 const pad2 = (value) => String(value).padStart(2, "0");
 
 // Livraison 24h/24 : le 1er créneau possible = maintenant + MIN_DELIVERY_LEAD_MINUTES.
+// Secondes remises a zero : le champ "heure" du formulaire ne connait que les
+// minutes. Sans cette remise a zero, un creneau saisi a HH:MM tombait toujours
+// quelques secondes AVANT la limite HH:MM:SS et se faisait refuser alors qu'il
+// etait valide.
 function earliestDeliveryDate() {
-  return new Date(Date.now() + MIN_DELIVERY_LEAD_MINUTES * 60000);
+  const earliest = new Date(Date.now() + MIN_DELIVERY_LEAD_MINUTES * 60000);
+  earliest.setSeconds(0, 0);
+  return earliest;
+}
+
+// Creneau PROPOSE par defaut : le 1er creneau possible arrondi au quart d'heure
+// superieur. Propose a la minute pres, il etait refuse des que le client mettait
+// plus de quelques secondes a remplir ses coordonnees. Mesure le 28 novembre a
+// 19h21 : le site proposait 19h50 et refusait tout avant 19h51'43" — autrement
+// dit il refusait sa propre proposition, a chaque fois, sans jamais en offrir
+// une autre. Un client a telephone, bloque. Le quart d'heure laisse le temps de
+// remplir le formulaire.
+function suggestedDeliveryDate() {
+  const suggestion = earliestDeliveryDate();
+  const reste = suggestion.getMinutes() % 15;
+  if (reste) suggestion.setMinutes(suggestion.getMinutes() + (15 - reste), 0, 0);
+  return suggestion;
 }
 
 // Livraison planifiée : le client saisit librement son heure (aucun blocage de
 // frappe). Le jour ne peut simplement pas être dans le passé.
 function initScheduleDefaults() {
-  const earliest = earliestDeliveryDate();
-  const earliestDay = formatDateInput(earliest);
+  const earliestDay = formatDateInput(earliestDeliveryDate());
   const floorDate = earliestDay > FIRST_DELIVERY_DATE ? earliestDay : FIRST_DELIVERY_DATE;
 
   deliveryDateInput.min = floorDate;
+
+  // Le jour vient de la suggestion, pas du 1er creneau possible : arrondir au
+  // quart d'heure peut faire passer minuit (23h55 -> 00h00 le lendemain).
+  const suggestion = suggestedDeliveryDate();
+  const suggestionDay = formatDateInput(suggestion);
+  const defaultDate = suggestionDay > floorDate ? suggestionDay : floorDate;
+
   if (!deliveryDateInput.value || deliveryDateInput.value < floorDate) {
-    deliveryDateInput.value = floorDate;
+    deliveryDateInput.value = defaultDate;
   }
-  // Valeur par défaut = 1er créneau possible, mais l'heure reste librement modifiable.
+  // Valeur par défaut = créneau proposé, mais l'heure reste librement modifiable.
   if (!deliverySlotInput.value) {
-    deliverySlotInput.value = `${pad2(earliest.getHours())}:${pad2(earliest.getMinutes())}`;
+    deliverySlotInput.value = `${pad2(suggestion.getHours())}:${pad2(suggestion.getMinutes())}`;
   }
   deliverySlotInput.removeAttribute("min");
+}
+
+// Le bouton de validation est colle en bas de l'ecran, le bloc « Planifier »
+// est plus haut et replie : un refus portant sur le creneau passait donc
+// totalement inapercu sur telephone. On surligne et on amene a l'ecran.
+function scrollToScheduleFields() {
+  [deliveryDateInput, deliverySlotInput].forEach((input) => {
+    if (input) input.classList.add("field-error");
+  });
+  if (deliverySlotInput) {
+    deliverySlotInput.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
 }
 
 // Si l'heure saisie est déjà passée pour le jour choisi (ex : 1h du matin alors
@@ -1557,14 +1599,26 @@ async function checkoutCart() {
     if (!scheduledDate || !scheduledSlot) {
       logProductEvent("pay_blocked_slot_missing");
       setCheckoutOptionsOpen(true);
-      cartMessage.textContent = t("msg_fill_fields");
+      // Message dedie : on annoncait ici « il manque votre prenom, votre
+      // telephone ou votre adresse » a un client dont les coordonnees etaient
+      // completes. Il cherchait donc son erreur la ou il n'y en avait pas.
+      cartMessage.textContent = t("msg_fill_slot");
+      scrollToScheduleFields();
       return;
     }
     deliveryAt = new Date(`${scheduledDate}T${scheduledSlot}`);
     if (Number.isNaN(deliveryAt.getTime()) || deliveryAt < earliestDeliveryDate()) {
       logProductEvent("pay_blocked_slot_soon");
       setCheckoutOptionsOpen(true);
+      // On ne se contente plus de refuser : le creneau a vieilli pendant que le
+      // client remplissait le formulaire. On lui pose le prochain creneau
+      // valide et on l'amene a l'ecran, sinon il reste devant un refus sans
+      // qu'aucune proposition ne lui soit faite — c'est ce qui bloquait.
+      deliveryDateInput.value = "";
+      deliverySlotInput.value = "";
+      initScheduleDefaults();
       cartMessage.textContent = t("msg_slot_too_soon");
+      scrollToScheduleFields();
       return;
     }
     customer.date = scheduledDate;
