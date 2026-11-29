@@ -40,6 +40,24 @@
       nav_cart: "Panier",
       hero_note:
         "Une envie, une petite faim ? On vous livre chez vous 7j/7 — même tard le soir, quand plus rien n'est ouvert. Le Thillot et 30 km alentour.",
+      trust_count: "sur Google · 4 avis",
+      trust_quote:
+        "« Livraison rapide, livreur très sympathique, pizza bien chaude. » — Delfine R.",
+      trust_cta: "Lire les avis →",
+      rev_eyebrow: "Ils ont commandé",
+      rev_title: "Ce qu'en disent nos clients",
+      rev_count: "4 avis sur Google",
+      rev_q1:
+        "« Livraison rapide, livreur très sympathique, pizza bien chaude et Lambrusco bien frais, parfait pour la première soirée de notre séjour. »",
+      rev_q2:
+        "« Pouvoir se faire livrer directement à La Bresse avec des tarifs qui restent raisonnables, c'est franchement rare dans le secteur. »",
+      rev_q3:
+        "« Gros coup de cœur pour les bretzels, franchement meilleurs que certains que l'on trouve sur les marchés de Noël ! »",
+      rev_q4:
+        "« Pouvoir se faire livrer c'est top quand on séjourne dans les Vosges. Tout était parfait, les pizzas étaient délicieuses. »",
+      rev_cta_all: "Voir les avis sur Google",
+      rev_cta_write: "Laisser un avis",
+      rev_note: "Avis publiés sur la fiche Google de L'Épicerie du Coin.",
       svc_order_title: "Commander à l'avance",
       svc_order_text:
         "Pour être sûr que vos produits soient disponibles et livrés dans les meilleures conditions !",
@@ -249,6 +267,24 @@
       nav_cart: "Cart",
       hero_note:
         "Hungry, or just craving something? We deliver to your door 7 days a week — even late at night, when nothing else is open. Le Thillot and 30 km around.",
+      trust_count: "on Google · 4 reviews",
+      trust_quote:
+        "“Fast delivery, very friendly driver, piping hot pizza.” — Delfine R.",
+      trust_cta: "Read the reviews →",
+      rev_eyebrow: "They ordered",
+      rev_title: "What our customers say",
+      rev_count: "4 reviews on Google",
+      rev_q1:
+        "“Fast delivery, very friendly driver, piping hot pizza and chilled Lambrusco — perfect for our first evening.”",
+      rev_q2:
+        "“Being able to have food delivered directly to La Bresse at reasonable prices is frankly rare in this area.”",
+      rev_q3:
+        "“We especially loved the pretzels — frankly better than some you find at Christmas markets!”",
+      rev_q4:
+        "“Being able to get delivery is fantastic when you're staying in the Vosges. Everything was perfect, the pizzas were delicious.”",
+      rev_cta_all: "See the reviews on Google",
+      rev_cta_write: "Leave a review",
+      rev_note: "Reviews published on L'Épicerie du Coin's Google listing.",
       svc_order_title: "Order ahead",
       svc_order_text:
         "To make sure your products are available and delivered in the best conditions!",
@@ -458,6 +494,24 @@
       nav_cart: "Warenkorb",
       hero_note:
         "Hunger oder einfach Lust auf etwas? Wir liefern zu Ihnen nach Hause, 7 Tage die Woche — auch spät abends, wenn sonst nichts mehr offen ist. Le Thillot und 30 km im Umkreis.",
+      trust_count: "auf Google · 4 Bewertungen",
+      trust_quote:
+        "„Schnelle Lieferung, sehr freundlicher Fahrer, Pizza schön heiß.“ — Delfine R.",
+      trust_cta: "Bewertungen lesen →",
+      rev_eyebrow: "Sie haben bestellt",
+      rev_title: "Das sagen unsere Kunden",
+      rev_count: "4 Bewertungen auf Google",
+      rev_q1:
+        "„Schnelle Lieferung, sehr freundlicher Fahrer, Pizza schön heiß und Lambrusco gut gekühlt — perfekt für den ersten Abend unseres Aufenthalts.“",
+      rev_q2:
+        "„Sich direkt nach La Bresse liefern lassen zu können, und das zu vernünftigen Preisen, ist in dieser Gegend wirklich selten.“",
+      rev_q3:
+        "„Besonders die Brezeln haben uns begeistert — ehrlich gesagt besser als manche auf den Weihnachtsmärkten!“",
+      rev_q4:
+        "„Sich liefern zu lassen ist großartig, wenn man in den Vogesen Urlaub macht. Alles war perfekt, die Pizzen waren köstlich.“",
+      rev_cta_all: "Bewertungen auf Google ansehen",
+      rev_cta_write: "Bewertung abgeben",
+      rev_note: "Bewertungen aus dem Google-Eintrag von L'Épicerie du Coin.",
       svc_order_title: "Im Voraus bestellen",
       svc_order_text:
         "Damit Ihre Produkte verfügbar sind und unter besten Bedingungen geliefert werden!",

@@ -153,6 +153,24 @@
       </header>
 
       <main>
+        <!-- Les avis Google sont a 5,0 ; la page n'en montrait aucun. Le lien
+             ouvre la fiche Google, ou le visiteur voit les avis complets. -->
+        <a
+          class="trustbar"
+          href="https://maps.google.com/maps?cid=10939925092803715313"
+          target="_blank"
+          rel="noopener"
+          aria-label="Nos avis Google : 5 sur 5"
+        >
+          <span class="trustbar-score">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <strong>5,0</strong>
+            <span data-i18n="trust_count">sur Google · 4 avis</span>
+          </span>
+          <span class="trustbar-quote" data-i18n="trust_quote">« Livraison rapide, livreur très sympathique, pizza bien chaude. »</span>
+          <span class="trustbar-cta" data-i18n="trust_cta">Lire les avis →</span>
+        </a>
+
         <section class="service-strip" id="livraison" aria-label="Services">
           <!-- Une seule famille de pictogrammes, trait fin, au même gabarit
                (48, stroke 1.5) que ceux du menu par familles. Les anciens
@@ -387,6 +405,68 @@
             Les boissons alcoolisées sont désactivées tant que la licence de vente à emporter n'est pas confirmée. L'abus d'alcool est dangereux pour la santé.
           </p>
         </section>
+        <!-- Les quatre avis Google, raccourcis mais jamais reformules. Le
+             texte complet reste accessible par le lien vers la fiche. -->
+        <section class="reviews" id="avis" aria-labelledby="avis-title">
+          <div class="reviews-head">
+            <div>
+              <p class="eyebrow" data-i18n="rev_eyebrow">Ils ont commandé</p>
+              <h2 id="avis-title" data-i18n="rev_title">Ce qu'en disent nos clients</h2>
+            </div>
+            <p class="reviews-score">
+              <span class="big">5,0</span>
+              <span class="sub">
+                <span class="stars" aria-hidden="true">★★★★★</span><br />
+                <span data-i18n="rev_count">4 avis sur Google</span>
+              </span>
+            </p>
+          </div>
+
+          <div class="review-grid">
+            <article class="review-card">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <blockquote data-i18n="rev_q1">« Livraison rapide, livreur très sympathique, pizza bien chaude et Lambrusco bien frais, parfait pour la première soirée de notre séjour. »</blockquote>
+              <p class="review-who">
+                <span class="review-avatar" aria-hidden="true">D</span>
+                <span><b>Delfine R.</b><br />Ramonchamp</span>
+              </p>
+            </article>
+
+            <article class="review-card">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <blockquote data-i18n="rev_q2">« Pouvoir se faire livrer directement à La Bresse avec des tarifs qui restent raisonnables, c'est franchement rare dans le secteur. »</blockquote>
+              <p class="review-who">
+                <span class="review-avatar" aria-hidden="true">S</span>
+                <span><b>Stéphane N.</b><br />La Bresse</span>
+              </p>
+            </article>
+
+            <article class="review-card">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <blockquote data-i18n="rev_q3">« Gros coup de cœur pour les bretzels, franchement meilleurs que certains que l'on trouve sur les marchés de Noël ! »</blockquote>
+              <p class="review-who">
+                <span class="review-avatar" aria-hidden="true">S</span>
+                <span><b>Steve B.</b><br />Le Thillot</span>
+              </p>
+            </article>
+
+            <article class="review-card">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <blockquote data-i18n="rev_q4">« Pouvoir se faire livrer c'est top quand on séjourne dans les Vosges. Tout était parfait, les pizzas étaient délicieuses. »</blockquote>
+              <p class="review-who">
+                <span class="review-avatar" aria-hidden="true">C</span>
+                <span><b>Carine R.</b><br />Ramonchamp</span>
+              </p>
+            </article>
+          </div>
+
+          <div class="reviews-foot">
+            <a class="ghost-btn" href="https://maps.google.com/maps?cid=10939925092803715313" target="_blank" rel="noopener" data-i18n="rev_cta_all">Voir les avis sur Google</a>
+            <a class="ghost-btn" href="https://search.google.com/local/writereview?placeid=ChIJuR64LdgB1ywR8aDy4ehr0pc" target="_blank" rel="noopener" data-i18n="rev_cta_write">Laisser un avis</a>
+            <p class="reviews-note" data-i18n="rev_note">Avis publiés sur la fiche Google de L'Épicerie du Coin.</p>
+          </div>
+        </section>
+
         <section class="newsletter" id="newsletter" aria-label="Newsletter">
           <div class="newsletter-inner">
             <p class="eyebrow" data-i18n="news_eyebrow">Restons en contact</p>
