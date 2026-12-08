@@ -1957,9 +1957,11 @@ function renderFamilyMenu() {
   const bandes = FAMILIES.map((family) => {
     const liste = familyProducts(family);
     if (!liste.length && !family.always) return "";
-    const depuis = family.always
-      ? t("family_menu_from")
-      : t("family_from", { price: formatPrice(Math.min(...liste.map((p) => getEffectivePrice(p)))) });
+    // Plus de prix sur les bandes de familles. « Des 12,90 € » etait faux la
+    // ou tous les produits valent le meme prix : les huit pizzas 26 cm sont
+    // toutes a 12,90 €, et « des » laissait croire a un tarif d'appel. Les
+    // cles family_from et family_menu_from restent dans i18n.js, traduites,
+    // au cas ou un affichage juste serait remis plus tard.
     const sansPhoto = Boolean(family.icon);
     return `
       <button class="family-band ${sansPhoto ? "is-emblem" : ""}" type="button" data-family="${family.key}">
@@ -1969,7 +1971,6 @@ function renderFamilyMenu() {
           <strong>${tFamily(family.key)}</strong>
           <small>${familySubtitle(family)}</small>
         </span>
-        <span class="family-from">${depuis}</span>
         <span class="family-chevron" aria-hidden="true">&rsaquo;</span>
       </button>
     `;

@@ -345,6 +345,23 @@ h2 {
   line-height: 1.3;
 }
 
+/* Une pastille, pas une ligne de texte : le but est qu'on la voie avant de
+   lire la phrase, pas en meme temps. Cuivre plein plutot que contour seul,
+   parce qu'a cet endroit la banniere est deja tres chargee. */
+.hero-note .free-delivery-flag {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 7px 20px;
+  border: 1px solid var(--copper);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(215, 122, 34, 0.24), rgba(215, 122, 34, 0.08));
+  color: var(--copper-light);
+  font-size: clamp(0.95rem, 1.6vw, 1.2rem);
+  font-weight: 900;
+  letter-spacing: 0.015em;
+  line-height: 1.2;
+}
+
 .primary-btn,
 .ghost-btn {
   display: inline-flex;
@@ -2326,12 +2343,23 @@ main {
 }
 
 .cart-total {
-  margin-bottom: 12px;
+  margin-bottom: 6px;
 }
 
 .cart-total strong {
   color: var(--copper-light);
   font-size: 1.4rem;
+}
+
+/* Le total est la seule somme affichee du parcours : sans cette ligne, le
+   client suppose des frais a venir et s'arrete. Discrete mais cuivree, pour
+   qu'elle se lise sans voler la vedette au montant juste au-dessus. */
+.cart-free-delivery {
+  margin: 0 0 12px;
+  color: var(--copper-light);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .cart-message {
@@ -5378,15 +5406,8 @@ main {
   font-size: 0.78rem;
 }
 
-.family-from {
-  position: absolute;
-  left: 20px;
-  bottom: 16px;
-  z-index: 3;
-  color: var(--copper-light);
-  font-size: 0.8rem;
-  font-weight: 800;
-}
+/* .family-from a ete retiree avec le prix des bandes de familles : elle etait
+   en position absolue, son retrait ne laisse donc aucun vide dans la bande. */
 
 .family-chevron {
   position: absolute;

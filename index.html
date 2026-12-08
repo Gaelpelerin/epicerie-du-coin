@@ -145,6 +145,12 @@
             <img src="assets/hero-cover-vosges.png" width="2000" height="593" fetchpriority="high" alt="L'Épicerie du Coin Room Service des Vosges - Le bon, tout près de chez vous." />
           </picture>
           <div class="hero-note">
+            <!-- Juste sous la banniere, avant la phrase : c'est le seul endroit
+                 vu par 100 % des visiteurs, alors que sept sur dix n'ouvrent
+                 jamais une fiche produit. Dit a part, et pas noye dans la
+                 phrase, parce que c'est une reponse a un doute, pas un detail
+                 de plus. -->
+            <p class="free-delivery-flag" data-i18n="hero_free_delivery">Livraison 100 % gratuite</p>
             <p data-i18n="hero_note">
               Une envie, une petite faim ? On vous livre chez vous 7j/7 — même tard le soir, quand plus rien n'est ouvert. Le Thillot et 30 km alentour.
             </p>
@@ -165,7 +171,11 @@
           <span class="trustbar-score">
             <span class="stars" aria-hidden="true">★★★★★</span>
             <strong>5,0</strong>
-            <span data-i18n="trust_count">sur Google · 4 avis</span>
+            <!-- Le nombre d'avis est volontairement tu : a quatre, le chiffre
+                 affaiblit la note au lieu de l'appuyer. La note et le nom de
+                 Google suffisent. A remettre le jour ou le compteur devient
+                 un argument. -->
+            <span data-i18n="trust_count">sur Google</span>
           </span>
           <span class="trustbar-quote" data-i18n="trust_quote">« Livraison rapide, livreur très sympathique, pizza bien chaude. »</span>
           <span class="trustbar-cta" data-i18n="trust_cta">Lire les avis →</span>
@@ -417,7 +427,7 @@
               <span class="big">5,0</span>
               <span class="sub">
                 <span class="stars" aria-hidden="true">★★★★★</span><br />
-                <span data-i18n="rev_count">4 avis sur Google</span>
+                <span data-i18n="rev_count">Note moyenne sur Google</span>
               </span>
             </p>
           </div>
@@ -673,6 +683,13 @@
             <span data-i18n="cart_total">Total estimé</span>
             <strong data-cart-total>0,00 €</strong>
           </div>
+          <!-- Collee au total, pas ailleurs : c'est a la seconde ou le client
+               lit le montant qu'il se demande ce qu'on va lui ajouter. Trois
+               paniers sur quatre etaient abandonnes avant meme le prenom, et
+               le site ne disait nulle part que la livraison ne coute rien. -->
+          <p class="cart-free-delivery" data-i18n="cart_free_delivery">
+            Livraison gratuite · aucun minimum de commande
+          </p>
           <button class="primary-btn full" type="button" data-checkout>Finaliser ma commande</button>
           <p class="cart-message" data-cart-message aria-live="polite"></p>
           <!-- Sous le bouton, jamais au-dessus : le but est de rattraper celui

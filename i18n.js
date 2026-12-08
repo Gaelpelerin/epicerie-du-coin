@@ -40,13 +40,14 @@
       nav_cart: "Panier",
       hero_note:
         "Une envie, une petite faim ? On vous livre chez vous 7j/7 — même tard le soir, quand plus rien n'est ouvert. Le Thillot et 30 km alentour.",
-      trust_count: "sur Google · 4 avis",
+      hero_free_delivery: "Livraison 100 % gratuite",
+      trust_count: "sur Google",
       trust_quote:
         "« Livraison rapide, livreur très sympathique, pizza bien chaude. » — Delfine R.",
       trust_cta: "Lire les avis →",
       rev_eyebrow: "Ils ont commandé",
       rev_title: "Ce qu'en disent nos clients",
-      rev_count: "4 avis sur Google",
+      rev_count: "Note moyenne sur Google",
       rev_q1:
         "« Livraison rapide, livreur très sympathique, pizza bien chaude et Lambrusco bien frais, parfait pour la première soirée de notre séjour. »",
       rev_q2:
@@ -61,8 +62,9 @@
       svc_order_title: "Commander à l'avance",
       svc_order_text:
         "Pour être sûr que vos produits soient disponibles et livrés dans les meilleures conditions !",
-      svc_delivery_title: "Livraison à votre adresse, 7 jours sur 7",
-      svc_delivery_text: "On arrive chez vous, où que vous soyez dans la zone.",
+      svc_delivery_title: "Livraison gratuite, 7 jours sur 7",
+      svc_delivery_text:
+        "On arrive chez vous, où que vous soyez dans la zone. Aucun frais de livraison, aucun minimum de commande.",
       svc_treat_title: "Une envie à toute heure ?",
       svc_treat_text: "Livraison en soirée, même tard — on est là pour vous régaler !",
       cta_shop: "Commander maintenant",
@@ -117,6 +119,7 @@
       checkout_reheat_note:
         "Vos plats sont livrés prêts à réchauffer. Préchauffez votre four 10 à 15 minutes avant dégustation.",
       cart_total: "Total estimé",
+      cart_free_delivery: "Livraison gratuite · aucun minimum de commande",
       checkout_btn: "Finaliser ma commande",
       checkout_send: "Envoyer la demande",
       checkout_fill: "Complétez vos informations pour envoyer la demande.",
@@ -267,13 +270,14 @@
       nav_cart: "Cart",
       hero_note:
         "Hungry, or just craving something? We deliver to your door 7 days a week — even late at night, when nothing else is open. Le Thillot and 30 km around.",
-      trust_count: "on Google · 4 reviews",
+      hero_free_delivery: "100% free delivery",
+      trust_count: "on Google",
       trust_quote:
         "“Fast delivery, very friendly driver, piping hot pizza.” — Delfine R.",
       trust_cta: "Read the reviews →",
       rev_eyebrow: "They ordered",
       rev_title: "What our customers say",
-      rev_count: "4 reviews on Google",
+      rev_count: "Average rating on Google",
       rev_q1:
         "“Fast delivery, very friendly driver, piping hot pizza and chilled Lambrusco — perfect for our first evening.”",
       rev_q2:
@@ -288,8 +292,9 @@
       svc_order_title: "Order ahead",
       svc_order_text:
         "To make sure your products are available and delivered in the best conditions!",
-      svc_delivery_title: "Delivery to your door, 7 days a week",
-      svc_delivery_text: "We come to you, wherever you are in the delivery zone.",
+      svc_delivery_title: "Free delivery, 7 days a week",
+      svc_delivery_text:
+        "We come to you, wherever you are in the delivery zone. No delivery fee, no minimum order.",
       svc_treat_title: "Craving something, any time?",
       svc_treat_text: "Evening delivery, even late — we're here to treat you!",
       cta_shop: "Order now",
@@ -344,6 +349,7 @@
       checkout_reheat_note:
         "Your dishes are delivered ready to reheat. Preheat your oven 10 to 15 minutes before eating.",
       cart_total: "Estimated total",
+      cart_free_delivery: "Free delivery · no minimum order",
       checkout_btn: "Complete my order",
       checkout_send: "Send request",
       checkout_fill: "Fill in your details to send the request.",
@@ -494,13 +500,14 @@
       nav_cart: "Warenkorb",
       hero_note:
         "Hunger oder einfach Lust auf etwas? Wir liefern zu Ihnen nach Hause, 7 Tage die Woche — auch spät abends, wenn sonst nichts mehr offen ist. Le Thillot und 30 km im Umkreis.",
-      trust_count: "auf Google · 4 Bewertungen",
+      hero_free_delivery: "100 % kostenlose Lieferung",
+      trust_count: "auf Google",
       trust_quote:
         "„Schnelle Lieferung, sehr freundlicher Fahrer, Pizza schön heiß.“ — Delfine R.",
       trust_cta: "Bewertungen lesen →",
       rev_eyebrow: "Sie haben bestellt",
       rev_title: "Das sagen unsere Kunden",
-      rev_count: "4 Bewertungen auf Google",
+      rev_count: "Durchschnittsbewertung bei Google",
       rev_q1:
         "„Schnelle Lieferung, sehr freundlicher Fahrer, Pizza schön heiß und Lambrusco gut gekühlt — perfekt für den ersten Abend unseres Aufenthalts.“",
       rev_q2:
@@ -515,8 +522,9 @@
       svc_order_title: "Im Voraus bestellen",
       svc_order_text:
         "Damit Ihre Produkte verfügbar sind und unter besten Bedingungen geliefert werden!",
-      svc_delivery_title: "Lieferung an Ihre Adresse, 7 Tage die Woche",
-      svc_delivery_text: "Wir kommen zu Ihnen, wo immer Sie im Liefergebiet sind.",
+      svc_delivery_title: "Kostenlose Lieferung, 7 Tage die Woche",
+      svc_delivery_text:
+        "Wir kommen zu Ihnen, wo immer Sie im Liefergebiet sind. Keine Liefergebühr, kein Mindestbestellwert.",
       svc_treat_title: "Lust auf etwas, zu jeder Zeit?",
       svc_treat_text: "Lieferung am Abend, auch spät — wir sind da, um Sie zu verwöhnen!",
       cta_shop: "Jetzt bestellen",
@@ -571,6 +579,7 @@
       checkout_reheat_note:
         "Ihre Gerichte werden fertig zum Aufwärmen geliefert. Heizen Sie Ihren Ofen 10 bis 15 Minuten vor dem Verzehr vor.",
       cart_total: "Geschätzte Summe",
+      cart_free_delivery: "Kostenlose Lieferung · kein Mindestbestellwert",
       checkout_btn: "Bestellung abschließen",
       checkout_send: "Anfrage senden",
       checkout_fill: "Füllen Sie Ihre Angaben aus, um die Anfrage zu senden.",
