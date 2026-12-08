@@ -5226,7 +5226,7 @@ main {
   .doors          { order: 3; }
   .service-strip  { order: 4; }
   .allergen-panel { order: 5; }
-  .notice         { order: 6; }
+  /* .notice n'est plus dans la page ; l'ordre 6 reste libre pour son retour. */
   .reviews        { order: 7; }
   .newsletter     { order: 8; }
   /* Sans ordre explicite, une section vaut 0 et remonte devant tout le reste :

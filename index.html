@@ -409,12 +409,15 @@
           </p>
         </section>
 
-        <section class="notice">
-          <strong data-i18n="notice_title">Vente d'alcool réglementée</strong>
-          <p data-i18n="notice_text">
-            Les boissons alcoolisées sont désactivées tant que la licence de vente à emporter n'est pas confirmée. L'abus d'alcool est dangereux pour la santé.
-          </p>
-        </section>
+        <!-- Le bandeau « Vente d'alcool reglementee » a ete retire le 8 decembre
+             2026 : plus aucun produit alcoolise n'est affiche, les onglets
+             Bieres, Vins et Bulles se masquent tout seuls faute de produits, et
+             la mention n'expliquait donc plus rien — elle annoncait juste une
+             absence que personne ne remarquait.
+             Pour le remettre le jour de la licence : section class="notice"
+             avec notice_title et notice_text, tous deux encore traduits dans
+             i18n.js, et la regle .notice dans styles.css est intacte. -->
+
         <!-- Les quatre avis Google, raccourcis mais jamais reformules. Le
              texte complet reste accessible par le lien vers la fiche. -->
         <section class="reviews" id="avis" aria-labelledby="avis-title">
